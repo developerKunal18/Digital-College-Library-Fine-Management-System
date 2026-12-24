@@ -1,0 +1,36 @@
+1. Features
+1. Register and manage library members.
+2. Add, update, and search books.
+3. Track available book copies.
+4. Issue books to members.
+5. Record book returns.
+6. Automatically calculate overdue fines.
+7. Maintain pending and paid fine records.
+8. Record fine payments.
+9. View member borrowing history.
+10. Generate overdue book reports.
+11. Export borrowing and fine reports to CSV.
+
+2. Project folder structure
+Digital_College_Library_Fine_Management/
+│
+├── main.py
+├── storage.py
+├── validators.py
+├── member_manager.py
+├── book_manager.py
+├── circulation_manager.py
+├── fine_manager.py
+├── report_manager.py
+│
+├── data/
+│   ├── members.json
+│   ├── books.json
+│   ├── borrow_records.json
+│   └── fine_payments.json
+│
+├── reports/
+│
+├── requirements.txt
+├── .gitignore
+└── README.md
